@@ -10,6 +10,6 @@ libcryptonote and libmultihash need boost libraries to be compiled. To get it do
 - `cd vcpkg`
 - `bootstrap-vcpkg.bat`
 - `vcpkg integrate install`
-- `vcpkg install boost:x86-windows`
+- `vcpkg install boost`
 
 You should be now good to go.
