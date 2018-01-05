@@ -2,4 +2,4 @@ Welcome to the hypepool wiki!
 
 ### Testnet
 
-- [Monero](/bonesoul/hypepool/wiki/Testnet/Monero)
+- [Monero](/bonesoul/hypepool/wiki/Monero)
