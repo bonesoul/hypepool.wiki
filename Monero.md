@@ -7,6 +7,10 @@ rpc daemon;
 
 `monerod.exe --testnet --add-exclusive-node 5.9.100.248:28080 --rpc-login user:pass`
 
+create wallet;
+
+`monero-wallet-cli.exe --testnet --daemon-login user:pass`
+
 wallet daemon;
 
-` monero-wallet-rpc.exe --testnet --rpc-login user:pass --rpc-bind-port 28085 --wallet-dir C:\ProgramData\bitmonero\testnet`
+`monero-wallet-rpc.exe --testnet --password "" --wallet-file pool --daemon-login user:pass --rpc-login user:pass --rpc-bind-port 28085`
