@@ -1,6 +1,6 @@
 **I want to help the project - where should I start?**
 
-First off, read [this](/Developer's-Guide), our [source code](/bonesoul/hypepool/tree/develop/src) and [docs](/bonesoul/hypepool/wiki).
+First off, read [this](/wiki/Developer's-Guide), our [source code](/bonesoul/hypepool/tree/develop/src) and [docs](/bonesoul/hypepool/wiki).
 
 We will probably only consider adding collaborators to the repository if you exhibit reasonable knowledge and help out in a big way. You can send us *any* pull-requests if you're not a collaborator.
 
