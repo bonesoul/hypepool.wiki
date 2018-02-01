@@ -4,6 +4,7 @@
 - `dotnet build --configuration Release`
 - `cd bin\Release\netcoreapp2.0`
 - `dotnet Hypepool.Benchmarks.dll`
+- `Rscript BuildPlots.R`
 
 ### Rplotter error
 
