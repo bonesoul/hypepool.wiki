@@ -2,3 +2,10 @@
 
 - Download R from https://cran.r-project.org/bin/
 - Set PATH and R_HOME.
+
+To run benchmarks;
+
+- `cd hypepool\src\Tests\Hypepool.Benchmarks`
+- `dotnet build --configuration Release`
+- `cd bin\Release\netcoreapp2.0`
+- `dotnet Hypepool.Benchmarks.dll`
